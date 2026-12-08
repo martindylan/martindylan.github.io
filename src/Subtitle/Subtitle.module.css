@@ -19,12 +19,13 @@
 
   margin: 0;
   padding: 0 0.5rem 0.125rem 0.25rem;
-  border: 2px solid var(--fg-col1);
-  border-top: 3px solid var(--bg);
-  border-bottom-right-radius: 1.25rem;
+  border-left: 2px solid var(--fg-col1);
+  /* border-top: 3px solid var(--bg); */
+  /* border-bottom-right-radius: 1.25rem; */
 
   background: var(--bg);
   color: var(--fg);
+  font-size: 1.25rem;
 }
 
 .name span {
